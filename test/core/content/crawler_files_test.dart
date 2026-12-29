@@ -69,5 +69,23 @@ void main() {
 
       expect(sitemap, contains('<loc>$canonical</loc>'));
     });
+
+    group('portfolio redirect', () {
+      final page = File('web/portfolio/index.html').readAsStringSync();
+
+      test('instant refresh and plain link → the same https target', () {
+        final refresh = RegExp(
+          '<meta http-equiv="refresh" content="0; url=(https://[^"]+)">',
+        ).firstMatch(page);
+        final link = RegExp('<a href="([^"]+)">').firstMatch(page);
+
+        expect(refresh, isNotNull);
+        expect(link?.group(1), equals(refresh!.group(1)));
+      });
+
+      test('page → holds no script', () {
+        expect(page.toLowerCase(), isNot(contains('<script')));
+      });
+    });
   });
 }
