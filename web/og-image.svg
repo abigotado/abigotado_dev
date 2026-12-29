@@ -37,7 +37,7 @@
     <text x="140" y="489" font-size="26" font-weight="700" fill="#E8EAF0">×3</text>
 
     <rect x="364" y="420" width="232" height="86" rx="12" fill="#1E222B" stroke="#2A2F3A"/>
-    <text x="388" y="455" font-size="16" fill="#9AA3B2">test coverage</text>
+    <text x="388" y="455" font-size="16" fill="#9AA3B2">coverage target</text>
     <text x="388" y="489" font-size="26" font-weight="700" fill="#E8EAF0">70–75%</text>
 
     <rect x="612" y="420" width="232" height="86" rx="12" fill="#1E222B" stroke="#2A2F3A"/>
