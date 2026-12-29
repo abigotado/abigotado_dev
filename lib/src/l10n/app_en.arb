@@ -249,7 +249,7 @@
   "@rm_about": {
     "description": "README document — the main 'about me' paragraph."
   },
-  "rm_ai": "I brought AI development pipelines into one team, multi-agent ones included (planning, implementation and independent review), and helped bring them into another. Both cut time per task by a factor of 3, and AI-written code is held to the same review standards as any other. For Somnio's open-source AI tools I wrote architecture and Terraform audit skills from scratch, added Kimi Code support and fixed skill installation for OpenCode and Codex. On my own: I published the core of my harness for Claude Code and Codex as tackroom. I write open-source Go CLIs that let coding agents work with YouTrack, Confluence, Slack, Jira and Redmine. I also published architecture-audit, a skill that checks module boundaries and produces a plan of fixes.",
+  "rm_ai": "I brought AI development pipelines into FinHarbor's team, multi-agent ones included (planning, implementation and independent review), and helped bring AI pipelines into the team at Digital Technologies & Platforms. Both cut time per task by a factor of 3, and AI-written code is held to the same review standards as any other. For Somnio's open-source AI tools I wrote architecture and Terraform audit skills from scratch, added Kimi Code support and fixed skill installation for OpenCode and Codex. On my own: I published the core of my harness for Claude Code and Codex as tackroom. I write open-source Go CLIs that let coding agents work with YouTrack, Confluence, Slack, Jira and Redmine. I also published architecture-audit, a skill that checks module boundaries and produces a plan of fixes.",
   "@rm_ai": {
     "description": "README document — the AI-first engineering paragraph."
   },
