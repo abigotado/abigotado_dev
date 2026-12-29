@@ -99,8 +99,16 @@ produces. Single-file mechanical fixes may skip the pipeline.
 ## Git & publication
 
 - Work lands via pull requests into `main` — `/ship` encodes the procedure.
-  Never push or merge `main` directly: every `main` push deploys production
+  Never push `main` directly. Each merge deploys production at once
   (`cd.yml` → GitHub Pages).
+- An agent session may merge a pull request only when both reviews of the
+  [agent workflow](#agent-workflow) — the `reviewer` agent, then the Codex
+  second opinion — are recorded on its final commit and CI is green. The
+  session that owns the pull request merges it, never a subagent.
+- A pull request that changes workflows (`.github/workflows/`), `tool/`, the
+  test or analyzer setup (`dart_test.yaml`, `test/flutter_test_config.dart`,
+  `analysis_options.yaml`) or the agent instructions (`CLAUDE.md`, `AGENTS.md`,
+  `.claude/`) waits for the owner.
 - Branches CI runs on: `feat/**`, `fix/**`, `chore/**`, `docs/**`.
 - Golden baselines regenerate only via the owner-triggered `generate` job in
   `golden.yml` (runs on `main` or a `fix/**` branch, pushes a
