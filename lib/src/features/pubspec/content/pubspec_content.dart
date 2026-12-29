@@ -11,13 +11,14 @@ const String pubspecLanguages = 'ru | en C2 | es C2';
 /// add/remove a [PubspecDependency]; a line with a localized comment also
 /// needs its arb key. Order is render order.
 const List<PubspecDependency> pubspecDependencies = [
+  PubspecDependency(package: 'ai_agent_harnesses', version: '^prod'),
+  PubspecDependency(package: 'multi_agent_pipelines', version: '^prod'),
+  PubspecDependency(package: 'fullstack_node_nextjs', version: '^prod'),
   PubspecDependency(package: 'flutter_dart', version: '^senior'),
   PubspecDependency(package: 'bloc_riverpod_signals', version: '^senior'),
   PubspecDependency(package: 'architecture_ddd', version: '^senior'),
   PubspecDependency(package: 'mobile_security', version: '^prod'),
-  PubspecDependency(package: 'ai_first_pipelines', version: '^evangelist'),
-  PubspecDependency(package: 'team_leadership', version: '^2.0.0-lead'),
-  PubspecDependency(package: 'fullstack_node_nextjs', version: '^prod'),
+  PubspecDependency(package: 'team_coordination', version: '^prod'),
   PubspecDependency(
     package: 'kotlin_swift',
     version: '^basic',

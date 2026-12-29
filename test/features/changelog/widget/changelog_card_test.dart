@@ -136,7 +136,7 @@ void main() {
     group('i18n — en', () {
       testWidgets(
         'career prose renders: crypto + fiat, Digital Technologies, '
-        'Russian Railways, breaking change, from editor-in-chief',
+        'Russian Railways, breaking change, from media and commerce',
         (tester) async {
           await _pumpSection(tester, surface: const Size(800, 1200));
           final body = _collectRichText(tester);
@@ -145,7 +145,10 @@ void main() {
           expect(body, contains('Digital Technologies'));
           expect(body, contains('Russian Railways'));
           expect(body, contains('breaking change'));
-          expect(body, contains('from editor-in-chief'));
+          expect(
+            body,
+            contains('from media and commerce to software development'),
+          );
         },
       );
 
@@ -163,7 +166,7 @@ void main() {
     // -----------------------------------------------------------------------
     group('i18n — ru', () {
       testWidgets(
-        'career prose renders: Цифровые технологии, РЖД, из шеф-редактора',
+        'career prose renders: Цифровые технологии, РЖД, из медиа и коммерции',
         (tester) async {
           await _pumpSection(
             tester,
@@ -173,7 +176,7 @@ void main() {
           final body = _collectRichText(tester);
           expect(body, contains('Цифровые технологии'));
           expect(body, contains('РЖД'));
-          expect(body, contains('из шеф-редактора'));
+          expect(body, contains('из медиа и коммерции — в разработчики'));
         },
       );
 
@@ -209,7 +212,7 @@ void main() {
     // -----------------------------------------------------------------------
     group('i18n — es', () {
       testWidgets(
-        'career prose renders: pipeline de IA, de redactor jefe',
+        'career prose renders: pipeline de IA, de los medios y el comercio',
         (tester) async {
           await _pumpSection(
             tester,
@@ -218,7 +221,10 @@ void main() {
           );
           final body = _collectRichText(tester);
           expect(body, contains('pipeline de IA'));
-          expect(body, contains('de redactor jefe'));
+          expect(
+            body,
+            contains('de los medios y el comercio al desarrollo de software'),
+          );
         },
       );
 
@@ -309,33 +315,13 @@ void main() {
       );
 
       testWidgets(
-        'en: "×3–5" (U+00D7 then 3 then U+2013 then 5) renders',
+        'en: w6 states "app speed ×3", not the dropped "×3–5" range',
         (tester) async {
           await _pumpSection(tester, surface: const Size(800, 1200));
           final body = _collectRichText(tester);
-          // U+00D7 multiplication sign, U+2013 en-dash
-          expect(
-            body,
-            contains('×3–5'),
-            reason:
-                '"×3–5" must appear with U+00D7 multiplication sign '
-                'and U+2013 en-dash',
-          );
-        },
-      );
-
-      testWidgets(
-        'en: "UI responsiveness ×3–5" renders as composed string',
-        (tester) async {
-          await _pumpSection(tester, surface: const Size(800, 1200));
-          final body = _collectRichText(tester);
-          expect(
-            body,
-            contains('UI responsiveness ×3–5'),
-            reason:
-                '"UI responsiveness ×3–5" must appear as a composed glyph '
-                'string',
-          );
+          // U+00D7 multiplication sign
+          expect(body, contains('app speed ×3'));
+          expect(body, isNot(contains('×3–5')));
         },
       );
     });

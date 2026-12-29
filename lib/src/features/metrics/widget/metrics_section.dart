@@ -9,7 +9,7 @@ import 'package:flutter/widgets.dart';
 ///
 /// The three metrics come straight from the résumé — the single source of truth
 /// for every figure on this page (CONCEPT rule: numbers must match the résumé):
-///   - UI responsiveness: ×3–5 (Somnio)
+///   - App speed: ×3, the app is 3 times faster (Somnio)
 ///   - Test coverage: 70–75% (RZD)
 ///   - Downloads: 10K+ across app stores (FinHarbor, Digital Technologies)
 ///
@@ -32,9 +32,9 @@ class MetricsSection extends StatelessWidget {
   /// Creates the metrics section.
   const MetricsSection({super.key});
 
-  /// Speed multiplier displayed on the UI-responsiveness card (sighted only).
-  /// U+00D7 × and U+2013 – per the approved codepoint list.
-  static const String _speedValue = '×3–5';
+  /// Speed multiplier displayed on the app-speed card (sighted only).
+  /// The app is 3 times faster. U+00D7 × per the approved codepoint list.
+  static const String _speedValue = '×3';
 
   /// Coverage range displayed on the test-coverage card (sighted only).
   /// U+2013 – per the approved codepoint list.

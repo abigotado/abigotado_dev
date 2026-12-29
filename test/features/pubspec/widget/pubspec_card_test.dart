@@ -233,17 +233,11 @@ void main() {
       );
 
       testWidgets(
-        'description contains "AI-first" (generalist framing)',
+        'description names the AI engineer / full-stack developer role',
         (tester) async {
           await _pumpCard(tester, surface: const Size(800, 900));
           final body = _collectRichText(tester);
-          expect(
-            body,
-            contains('AI-first'),
-            reason:
-                'pubspec description must include "AI-first" — '
-                'generalist framing',
-          );
+          expect(body, contains('AI engineer / full-stack developer'));
         },
       );
 
@@ -348,13 +342,23 @@ void main() {
           // list), with known acronyms humanized (ai → AI, ddd → DDD).
           expect(
             node.label,
-            contains('team leadership'),
+            contains('team coordination'),
             reason: 'a skill name must be announced, not just the summary',
           );
           expect(
             node.label,
-            contains('AI first pipelines'),
+            contains('AI agent harnesses'),
             reason: 'acronym AI must be humanized in the spoken skill list',
+          );
+          expect(
+            node.label,
+            contains('multi-agent pipelines'),
+            reason: 'the compound adjective must be spoken hyphenated',
+          );
+          expect(
+            node.label.indexOf('AI agent harnesses'),
+            lessThan(node.label.indexOf('flutter dart')),
+            reason: 'AI engineering is announced before the Flutter base',
           );
           expect(
             node.label,
@@ -371,7 +375,7 @@ void main() {
           // the aggregated label must NOT contain version syntax.
           expect(
             node.label,
-            isNot(contains('^evangelist')),
+            isNot(contains('^')),
             reason: 'decorative version tokens must be excluded from a11y',
           );
 

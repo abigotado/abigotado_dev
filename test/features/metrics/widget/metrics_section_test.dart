@@ -60,7 +60,7 @@ Future<void> _pumpSection(
 // ---------------------------------------------------------------------------
 // Tests
 //
-// Card order (matches the résumé sync): 0 = UI responsiveness (×3–5),
+// Card order (matches the résumé sync): 0 = app speed (×3),
 // 1 = test coverage (70–75%), 2 = downloads (10K+).
 // ---------------------------------------------------------------------------
 
@@ -167,10 +167,10 @@ void main() {
     });
 
     group('i18n — en', () {
-      testWidgets('speed card shows ×3–5 (U+00D7, U+2013)', (tester) async {
+      testWidgets('speed card shows ×3 (U+00D7)', (tester) async {
         await _pumpSection(tester, surface: const Size(800, 600));
-        // U+00D7 × followed by "3", U+2013 –, "5"
-        expect(find.text('×3–5'), findsOneWidget);
+        // U+00D7 × followed by "3"
+        expect(find.text('×3'), findsOneWidget);
       });
 
       testWidgets('coverage card shows 70–75% (U+2013)', (tester) async {
@@ -184,9 +184,9 @@ void main() {
         expect(find.text('10K+'), findsOneWidget);
       });
 
-      testWidgets('UI responsiveness label is present', (tester) async {
+      testWidgets('app speed label is present', (tester) async {
         await _pumpSection(tester, surface: const Size(800, 600));
-        expect(find.text('UI responsiveness'), findsOneWidget);
+        expect(find.text('app speed'), findsOneWidget);
       });
 
       testWidgets('test coverage bar label is present', (tester) async {
@@ -220,14 +220,14 @@ void main() {
       });
 
       testWidgets(
-        'coverage label shows "планка тестов"',
+        'coverage label shows "порог покрытия кода"',
         (tester) async {
           await _pumpSection(
             tester,
             surface: const Size(800, 600),
             locale: const Locale('ru'),
           );
-          expect(find.text('планка тестов'), findsOneWidget);
+          expect(find.text('порог покрытия кода'), findsOneWidget);
         },
       );
 
@@ -255,14 +255,14 @@ void main() {
       });
 
       testWidgets(
-        'coverage label shows "listón de tests"',
+        'coverage label shows "cobertura mínima de código"',
         (tester) async {
           await _pumpSection(
             tester,
             surface: const Size(800, 600),
             locale: const Locale('es'),
           );
-          expect(find.text('listón de tests'), findsOneWidget);
+          expect(find.text('cobertura mínima de código'), findsOneWidget);
         },
       );
     });
@@ -270,21 +270,21 @@ void main() {
     group('a11y — no raw glyphs reach the screen reader', () {
       testWidgets(
         'speed card (index 0) semantics label is glyph-free: '
-        'contains "3 to 5 times", excludes × and –',
+        'contains "app speed: 3 times faster", excludes × and –',
         (tester) async {
           final handle = tester.ensureSemantics();
 
           await _pumpSection(tester, surface: const Size(800, 600));
 
-          // Card order: 0 = UI responsiveness (×3–5)
+          // Card order: 0 = app speed (×3)
           final node = tester.getSemantics(find.byType(MetricCard).at(0));
 
           expect(
             node.label,
-            contains('3 to 5 times'),
+            contains('app speed: 3 times faster'),
             reason:
-                'speed card semantics label must include '
-                'glyph-free "3 to 5 times"',
+                'speed card semantics label must include the '
+                'glyph-free wording',
           );
           expect(
             node.label,

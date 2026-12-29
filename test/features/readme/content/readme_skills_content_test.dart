@@ -59,8 +59,8 @@ void main() {
 
   group('educationEntries', () {
     group('count', () {
-      test('exactly 2 entries', () {
-        expect(educationEntries.length, equals(2));
+      test('exactly 3 entries', () {
+        expect(educationEntries.length, equals(3));
       });
     });
 
@@ -84,8 +84,8 @@ void main() {
 
   group('certifications', () {
     group('count', () {
-      test('exactly 2 entries', () {
-        expect(certifications.length, equals(2));
+      test('exactly 1 entry', () {
+        expect(certifications.length, equals(1));
       });
     });
 

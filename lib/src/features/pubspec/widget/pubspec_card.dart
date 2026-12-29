@@ -32,12 +32,14 @@ import 'package:flutter/widgets.dart';
 /// description: {l10n.pubspec_description}
 ///
 /// dependencies:
+///   ai_agent_harnesses: ^prod
+///   multi_agent_pipelines: ^prod
+///   fullstack_node_nextjs: ^prod
 ///   flutter_dart: ^senior
 ///   bloc_riverpod_signals: ^senior
 ///   architecture_ddd: ^senior
 ///   mobile_security: ^prod
-///   ai_first_pipelines: ^evangelist
-///   team_leadership: ^2.0.0-lead
+///   team_coordination: ^prod
 ///   kotlin_swift: ^basic  # plugins, Pigeon
 ///
 /// environment:
@@ -102,7 +104,14 @@ class PubspecCard extends StatelessWidget {
     // themselves (the section's actual content), generated from the content
     // list so it never drifts. Version constraints / syntax stay decorative.
     final spokenSkills = pubspecDependencies
-        .map((dep) => dep.package.split('_').map(_spokenWord).join(' '))
+        .map(
+          (dep) => dep.package
+              // The compound adjective is hyphenated in speech.
+              .replaceFirst('multi_agent', 'multi-agent')
+              .split('_')
+              .map(_spokenWord)
+              .join(' '),
+        )
         .join(', ');
     final semanticsLabel = '${l10n.pubspec_a11y}: $spokenSkills';
 

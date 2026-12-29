@@ -344,7 +344,7 @@ void main() {
           );
           // Approved card body in Russian.
           expect(
-            find.text('«Теперь честно. Одобрено — отправляю в RELEASE.»'),
+            find.text('«Теперь честно. Одобрено — отправляю в RELEASE».'),
             findsOneWidget,
           );
           // Nitpick text must not appear.
@@ -365,7 +365,7 @@ void main() {
 
           expect(find.text('aprobado: calidad humana'), findsOneWidget);
           expect(
-            find.text('«Ahora sí es honesto. Aprobado — a RELEASE.»'),
+            find.text('«Ahora sí es honesto. Aprobado — a RELEASE».'),
             findsOneWidget,
           );
           expect(find.text('poniendo pegas'), findsNothing);
