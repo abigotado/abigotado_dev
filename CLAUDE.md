@@ -106,9 +106,10 @@ produces. Single-file mechanical fixes may skip the pipeline.
   second opinion — are recorded on its final commit and CI is green. The
   session that owns the pull request merges it, never a subagent.
 - A pull request that changes workflows (`.github/workflows/`), `tool/`, the
-  test or analyzer setup (`dart_test.yaml`, `test/flutter_test_config.dart`,
-  `analysis_options.yaml`) or the agent instructions (`CLAUDE.md`, `AGENTS.md`,
-  `.claude/`) waits for the owner.
+  test or analyzer setup (such as `dart_test.yaml`, `analysis_options.yaml`,
+  `test/flutter_test_config.dart`, `test/golden/golden_harness.dart` and the
+  test or analyzer package versions in `pubspec.*`) or the agent instructions
+  (`CLAUDE.md`, `AGENTS.md`, `.claude/`) waits for the owner.
 - Branches CI runs on: `feat/**`, `fix/**`, `chore/**`, `docs/**`.
 - Golden baselines regenerate only via the owner-triggered `generate` job in
   `golden.yml` (runs on `main` or a `fix/**` branch, pushes a

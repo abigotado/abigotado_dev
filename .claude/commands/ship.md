@@ -20,8 +20,9 @@ Ship the current change as a pull request:
    the branch fast-forwards onto the baseline commit (preconditions in that
    README); otherwise say so in the PR body and the owner regenerates on
    `main` after merge.
-6. Get both reviews (`reviewer`, then the Codex second opinion) on the PR's
-   final commit — a later commit needs them again — and wait for CI.
+6. Wait for CI, and check that both reviews (`reviewer`, then the Codex second
+   opinion) are on the PR's head commit; a commit added after them needs them
+   again.
 7. Merge only if `CLAUDE.md` → **Git & publication** allows it; otherwise
    leave the PR open for the owner. Never push `main` directly. Each merge
    deploys production at once (`cd.yml`).
