@@ -255,14 +255,14 @@ void main() {
       });
 
       testWidgets(
-        'coverage label shows "cobertura mínima de código"',
+        'coverage label shows "cobertura mínima"',
         (tester) async {
           await _pumpSection(
             tester,
             surface: const Size(800, 600),
             locale: const Locale('es'),
           );
-          expect(find.text('cobertura mínima de código'), findsOneWidget);
+          expect(find.text('cobertura mínima'), findsOneWidget);
         },
       );
     });
