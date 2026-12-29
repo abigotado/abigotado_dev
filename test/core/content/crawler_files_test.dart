@@ -86,6 +86,39 @@ void main() {
       test('page → holds no script', () {
         expect(page.toLowerCase(), isNot(contains('<script')));
       });
+
+      test('preview tags → name this page, with the main page image', () {
+        String? tag(String source, String key) => RegExp(
+          '<meta (?:name|property)="$key" content="([^"]*)">',
+        ).firstMatch(source)?.group(1);
+        const title = 'Portfolio — Nikita Kovalenko';
+        const description = 'My projects, with descriptions and links.';
+        final expected = {
+          'description': description,
+          'og:type': 'website',
+          'og:site_name': tag(html, 'og:site_name'),
+          'og:title': title,
+          'og:description': description,
+          'og:url': '${canonical}portfolio/',
+          'twitter:title': title,
+          'twitter:description': description,
+          for (final key in [
+            'og:image',
+            'og:image:width',
+            'og:image:height',
+            'og:image:alt',
+            'twitter:card',
+            'twitter:image',
+            'twitter:image:alt',
+          ])
+            key: tag(html, key),
+        };
+
+        expect(expected.values, isNot(contains(null)));
+        expect({
+          for (final key in expected.keys) key: tag(page, key),
+        }, equals(expected));
+      });
     });
   });
 }
