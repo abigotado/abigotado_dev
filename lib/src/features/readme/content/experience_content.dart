@@ -25,7 +25,7 @@ const List<ExperienceEntry> experienceEntries = [
     org: _org3,
     role: _role3,
     summary: _sum3,
-    achievements: [_exp3b1, _exp3b2, _exp3b3],
+    achievements: [_exp3b1, _exp3b2, _exp3b3, _exp3b4],
   ),
   ExperienceEntry(
     org: _org4,
@@ -75,6 +75,7 @@ String _sum3(AppLocalizations l) => l.rm_exp3_sum;
 String _exp3b1(AppLocalizations l) => l.rm_exp3_b1;
 String _exp3b2(AppLocalizations l) => l.rm_exp3_b2;
 String _exp3b3(AppLocalizations l) => l.rm_exp3_b3;
+String _exp3b4(AppLocalizations l) => l.rm_exp3_b4;
 
 // Entry 4 — CPI Technologies GmbH.
 String _org4(AppLocalizations l) => l.rm_exp4_org;

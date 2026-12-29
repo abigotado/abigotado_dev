@@ -4,7 +4,7 @@
   "@name": {
     "description": "The author's full name."
   },
-  "sub": "Team lead / Flutter engineer · architecture & teams from scratch · AI-first processes",
+  "sub": "AI engineer / full-stack developer · agent harnesses · 5+ years of Flutter",
   "@sub": {
     "description": "One-line professional subtitle shown below the name on the landing page."
   },
@@ -44,7 +44,7 @@
   "@rev_hdr": {
     "description": "Header line of the reviewer comment card (what the reviewer commented on)."
   },
-  "revtext_run": "“Too modest. The guy has 10K+ downloads and a UI made 3–5× faster. Requesting changes.”",
+  "revtext_run": "“Too modest. The guy has 10K+ downloads and an app made 3× faster. Requesting changes.”",
   "@revtext_run": {
     "description": "Body of the reviewer comment card while nitpicking (requesting changes)."
   },
@@ -56,9 +56,9 @@
   "@skip": {
     "description": "Label on the button that skips the build-scenario animation."
   },
-  "m2": "UI responsiveness",
+  "m2": "app speed",
   "@m2": {
-    "description": "Metrics section — label for the UI-responsiveness card (sighted caption)."
+    "description": "Metrics section — label for the app-speed card (sighted caption)."
   },
   "m4": "test coverage bar",
   "@m4": {
@@ -68,9 +68,9 @@
   "@m_dl": {
     "description": "Metrics section — label for the app-store downloads card (sighted caption)."
   },
-  "m2_a11y": "UI responsiveness: 3 to 5 times faster",
+  "m2_a11y": "app speed: 3 times faster",
   "@m2_a11y": {
-    "description": "Metrics section — glyph-free screen-reader label for the UI-responsiveness card."
+    "description": "Metrics section — glyph-free screen-reader label for the app-speed card."
   },
   "m4_a11y": "test coverage bar: 70 to 75 percent",
   "@m4_a11y": {
@@ -84,9 +84,9 @@
   "@ch1": {
     "description": "Badge on the pubspec.yaml card header — labels the card as the skills section."
   },
-  "pubspec_description": "Team lead / Flutter engineer · architecture, team leadership, AI-first delivery",
+  "pubspec_description": "AI engineer / full-stack developer · agent architecture, harnesses, Flutter",
   "@pubspec_description": {
-    "description": "The 'description:' value inside the pubspec.yaml skills card. Generalist framing, consistent with the hero subtitle — deliberately NOT fintech-specific (the mockup's fintech value is discarded)."
+    "description": "The 'description:' value inside the pubspec.yaml skills card. AI engineering and full-stack first, consistent with the hero subtitle."
   },
   "pcm": "# plugins, Pigeon",
   "@pcm": {
@@ -124,7 +124,7 @@
   "@ch_org6": {
     "description": "Career v6.x org — identical across all locales by design (brand name)."
   },
-  "w1": "crypto + fiat: cards, payments, 2FA/OTP, KYC · native Pigeon plugins",
+  "w1": "crypto + fiat: cards, payments, 2FA/OTP, KYC · modular architecture · multi-agent pipeline · Pigeon plugins",
   "@w1": {
     "description": "Career v5.x description line."
   },
@@ -136,15 +136,15 @@
   "@w3": {
     "description": "Career v3.x description line."
   },
-  "w4": "Clean Architecture · tests from zero to a 70–75% bar",
+  "w4": "Clean Architecture · automated tests with a 70–75% coverage requirement",
   "@w4": {
     "description": "Career v2.x description line."
   },
-  "w5": "from editor-in-chief to developer",
+  "w5": "from media and commerce to software development",
   "@w5": {
     "description": "Career v1.0 description line."
   },
-  "w6": "team coordination & releases · full-stack: Flutter + Node.js/TS + Next.js · AI toolkit from ticket to PR · UI responsiveness ×3–5",
+  "w6": "agent harness for the team · full-stack: Node.js/TS + Next.js + Flutter · team coordination & releases · app speed ×3",
   "@w6": {
     "description": "Career v6.x description line."
   },
@@ -225,7 +225,7 @@
   "@rm_anchor_contacts": {
     "description": "README anchor-bar chip label jumping to the contacts section."
   },
-  "rm_role": "Team lead / Flutter engineer. I build apps, teams, and engineering processes.",
+  "rm_role": "AI engineer and full-stack developer with a strong Flutter base.",
   "@rm_role": {
     "description": "README document header — one-line role statement below the name."
   },
@@ -233,7 +233,7 @@
   "@rm_collab_intro": {
     "description": "README document — intro line above the three collaboration-format bullets."
   },
-  "rm_collab_staff": "in-house — team lead / tech lead for mobile (or a strong senior)",
+  "rm_collab_staff": "in-house — AI engineer or full-stack developer, senior Flutter developer, team lead / tech lead",
   "@rm_collab_staff": {
     "description": "README document — collaboration format: full-time/staff role."
   },
@@ -245,15 +245,15 @@
   "@rm_collab_team": {
     "description": "README document — collaboration format: assembling and leading a team."
   },
-  "rm_about": "My core expertise is Flutter: 5+ years of cross-platform development, from architecture designed from scratch (DDD, Clean Architecture, feature-first) to shipping in the stores. Around the code, I build out the whole engineering process: Git flow, CI/CD, review, and testing with a 70–75% coverage bar. I coordinate a project team's work: task breakdown, releases, keeping mobile and backend in sync. I mentor developers and run technical interviews. These days I work across the full stack: beyond mobile, Node.js/TypeScript and Java/Spring Boot on the backend, Next.js on the web, SQL, and infrastructure (Docker, nginx, CI/CD), plus working knowledge of Go and C++.",
+  "rm_about": "I design agent architecture and harnesses: orchestration, agent roles, context management, security and independent code review by another model. Agents take work from ticket to reviewed pull request. The core of my personal harness is open source. I have worked with Flutter for 5+ years, much of that in fintech and crypto, and designed app architecture from scratch. On the backend I work with Node.js and know Java well. I have mentored developers and run technical interviews.",
   "@rm_about": {
     "description": "README document — the main 'about me' paragraph."
   },
-  "rm_ai": "I know how, and like, to build AI engineering into the workflow: I set up agent harnesses, skills, and multi-agent pipelines for teams on Claude Code, Codex, opencode, and Cursor that take a task from ticket to reviewed PR, automated PR review included. They cut task time by 2–3x, and AI-written code is held to the same strict review as hand-written code. I also write open-source CLIs for coding agents. I stay deeply engaged with the AI space: tracking how models and tools evolve and carrying working practices into the team process.",
+  "rm_ai": "I brought a multi-agent AI development pipeline into FinHarbor's team (planning, implementation and independent review) and helped bring an AI pipeline into the team at Digital Technologies & Platforms. Both cut time per task by a factor of 3, and AI-written code is held to the same review standards as any other. For Somnio's open-source AI tools I wrote architecture and Terraform audit skills from scratch, added Kimi Code support and fixed skill installation for OpenCode and Codex. On my own: I published the core of my harness for Claude Code and Codex as tackroom. I write open-source Go CLIs that let coding agents work with YouTrack, Confluence, Slack, Jira and Redmine. I also published architecture-audit, a skill that checks module boundaries and produces a plan of fixes.",
   "@rm_ai": {
     "description": "README document — the AI-first engineering paragraph."
   },
-  "rm_domains": "I've worked across different domains — enterprise systems, real-time apps and chat, media — with deep hands-on experience in fintech and crypto (payments, cards, KYC, security).",
+  "rm_domains": "I have built enterprise apps and real-time chats. In fintech and crypto I worked on payments, cards and KYC. Before software I worked in major media and in commerce, including in management roles.",
   "@rm_domains": {
     "description": "README document — the domains-worked-in paragraph."
   },
@@ -285,27 +285,27 @@
   "@rm_exp1_org": {
     "description": "README experience entry 1 org — identical across all locales by design (brand name, not a missing translation)."
   },
-  "rm_exp1_role": "Flutter Developer",
+  "rm_exp1_role": "AI Engineer / Full-Stack Developer",
   "@rm_exp1_role": {
     "description": "README experience entry 1 — role title."
   },
-  "rm_exp1_sum": "Cross-platform development at one of the leading international Flutter consultancies, across multiple client applications.",
+  "rm_exp1_sum": "Agent harness and AI tools for the team, full-stack work on a client product (backend, web, Flutter).",
   "@rm_exp1_sum": {
     "description": "README experience entry 1 — one-sentence engagement summary."
   },
-  "rm_exp1_b1": "Coordinate the project team's day-to-day work without a formal lead title: split and route tasks, align mobile and backend changes, cut mobile releases",
+  "rm_exp1_b1": "Designed and built most of the agent harness my whole team uses: skills, agent roles, tracker integration, automated review. The path from ticket to pull request is fully automated, with mandatory tests and review",
   "@rm_exp1_b1": {
     "description": "README experience entry 1 — achievement bullet 1."
   },
-  "rm_exp1_b2": "Built the team's AI development toolkit: agent skills that take a ticket to a reviewed PR (analysis, implementation with tests, simulator screenshots), automated PR review against company standards, a tracker CLI",
+  "rm_exp1_b2": "Build features end to end using coding agents: Node.js/TypeScript backend (business logic, APIs, real-time event processing), Next.js admin panel, Flutter app",
   "@rm_exp1_b2": {
     "description": "README experience entry 1 — achievement bullet 2."
   },
-  "rm_exp1_b3": "Ship features end to end: Flutter client, Node.js/TypeScript backend, Next.js web",
+  "rm_exp1_b3": "Coordinate the team without a formal lead title: break down and assign tasks, review code, keep mobile and backend in sync, run mobile releases",
   "@rm_exp1_b3": {
     "description": "README experience entry 1 — achievement bullet 3."
   },
-  "rm_exp1_b4": "Reworked stream-heavy state management and made the app ~3–5× faster and more responsive",
+  "rm_exp1_b4": "Reworked state management and stream handling: removed duplicate subscriptions and moved heavy parsing to a separate isolate, which made the app 3 times faster",
   "@rm_exp1_b4": {
     "description": "README experience entry 1 — achievement bullet 4."
   },
@@ -313,27 +313,27 @@
   "@rm_exp2_org": {
     "description": "README experience entry 2 org — identical across all locales by design (brand name, not a missing translation)."
   },
-  "rm_exp2_role": "Flutter Developer",
+  "rm_exp2_role": "Flutter Developer (part-time, freelance)",
   "@rm_exp2_role": {
     "description": "README experience entry 2 — role title."
   },
-  "rm_exp2_sum": "Hybrid crypto + fiat fintech app (payment cards, crypto exchange, trading) in a distributed international team, with 10K+ downloads across app stores.",
+  "rm_exp2_sum": "White-label fintech app for crypto and fiat: payment cards, crypto exchange, trading. Distributed international team, 10K+ downloads across app stores.",
   "@rm_exp2_sum": {
     "description": "README experience entry 2 — one-sentence engagement summary."
   },
-  "rm_exp2_b1": "Built the in-app payments and card features",
+  "rm_exp2_b1": "Introduced a multi-agent pipeline for the team (planning, implementation, independent review), which cut time per task by a factor of 3 with the same quality requirements",
   "@rm_exp2_b1": {
     "description": "README experience entry 2 — achievement bullet 1."
   },
-  "rm_exp2_b2": "Built the mobile side of the 2FA/OTP flows (integration and UI)",
+  "rm_exp2_b2": "Worked on payments, bank cards, 2FA/OTP and KYC in the mobile app",
   "@rm_exp2_b2": {
     "description": "README experience entry 2 — achievement bullet 2."
   },
-  "rm_exp2_b3": "Worked on the mobile side of KYC verification (Sumsub)",
+  "rm_exp2_b3": "Led the move to a modular architecture through to completion, starting by extracting cards, merchant acquiring and accounts into packages. Built shared localization for the white-label client apps",
   "@rm_exp2_b3": {
     "description": "README experience entry 2 — achievement bullet 3."
   },
-  "rm_exp2_b4": "Built internal Flutter plugins and packages, including native ones via Pigeon (Kotlin/Swift)",
+  "rm_exp2_b4": "Write internal Flutter plugins and packages, including native ones via Pigeon (Kotlin/Swift). Introduced unit tests and structured logging",
   "@rm_exp2_b4": {
     "description": "README experience entry 2 — achievement bullet 4."
   },
@@ -345,31 +345,35 @@
   "@rm_exp3_role": {
     "description": "README experience entry 3 — role title."
   },
-  "rm_exp3_sum": "Developed and maintained a large cross-platform mobile app with 10K+ downloads across app stores.",
+  "rm_exp3_sum": "Developed and maintained a large cross-platform mobile app. 10K+ downloads across app stores.",
   "@rm_exp3_sum": {
     "description": "README experience entry 3 — one-sentence engagement summary."
   },
-  "rm_exp3_b1": "Optimized performance and reduced the app's size",
+  "rm_exp3_b1": "Helped bring AI into development, from the first tools to a full AI pipeline, which cut time per task by a factor of 3",
   "@rm_exp3_b1": {
     "description": "README experience entry 3 — achievement bullet 1."
   },
-  "rm_exp3_b2": "Built a real-time chat on WebSocket",
+  "rm_exp3_b2": "Was one of the developers who led the app's move to a modular architecture",
   "@rm_exp3_b2": {
     "description": "README experience entry 3 — achievement bullet 2."
   },
-  "rm_exp3_b3": "One of the drivers of the team's AI adoption — from scratch to a fully AI-assisted pipeline",
+  "rm_exp3_b3": "Built a real-time chat over WebSocket",
   "@rm_exp3_b3": {
     "description": "README experience entry 3 — achievement bullet 3."
+  },
+  "rm_exp3_b4": "Reduced app size and sped up the UI by removing unused dependencies and assets and moving heavy work off the UI thread",
+  "@rm_exp3_b4": {
+    "description": "README experience entry 3 — achievement bullet 4."
   },
   "rm_exp4_org": "CPI Technologies GmbH",
   "@rm_exp4_org": {
     "description": "README experience entry 4 org — identical across all locales by design (brand name, not a missing translation)."
   },
-  "rm_exp4_role": "Flutter Developer",
+  "rm_exp4_role": "Flutter Developer (part-time, then full-time)",
   "@rm_exp4_role": {
     "description": "README experience entry 4 — role title."
   },
-  "rm_exp4_sum": "Developed cross-platform applications from scratch across several domains, including fintech and crypto.",
+  "rm_exp4_sum": "Built cross-platform apps from scratch (iOS, Android, Web), including fintech and crypto products.",
   "@rm_exp4_sum": {
     "description": "README experience entry 4 — one-sentence engagement summary."
   },
@@ -377,15 +381,15 @@
   "@rm_exp4_b1": {
     "description": "README experience entry 4 — achievement bullet 1."
   },
-  "rm_exp4_b2": "Implemented the Stripe API for in-app payments",
+  "rm_exp4_b2": "Integrated Stripe payments",
   "@rm_exp4_b2": {
     "description": "README experience entry 4 — achievement bullet 2."
   },
-  "rm_exp4_b3": "Integrated Firebase Auth, Storage, and Firestore; built chats on Firestore and Matrix.org",
+  "rm_exp4_b3": "Integrated Firebase (Auth, Storage, Firestore) and built chats on Firestore and Matrix.org",
   "@rm_exp4_b3": {
     "description": "README experience entry 4 — achievement bullet 3."
   },
-  "rm_exp4_b4": "Integrated video streaming with LiveKit and WebRTC",
+  "rm_exp4_b4": "Built video streaming with LiveKit and WebRTC",
   "@rm_exp4_b4": {
     "description": "README experience entry 4 — achievement bullet 4."
   },
@@ -397,23 +401,23 @@
   "@rm_exp5_role": {
     "description": "README experience entry 5 — role title."
   },
-  "rm_exp5_sum": "Maintained and refactored enterprise mobile apps for an 850K-employee company, used by thousands of employees, and built new apps from scratch.",
+  "rm_exp5_sum": "Maintained and refactored enterprise apps used by thousands of employees, and built new ones.",
   "@rm_exp5_sum": {
     "description": "README experience entry 5 — one-sentence engagement summary."
   },
-  "rm_exp5_b1": "Migrated the app to Clean Architecture",
+  "rm_exp5_b1": "Migrated the app to Clean Architecture and integrated YuMoney payments",
   "@rm_exp5_b1": {
     "description": "README experience entry 5 — achievement bullet 1."
   },
-  "rm_exp5_b2": "Introduced testing with a 70–75% coverage bar where none existed",
+  "rm_exp5_b2": "Introduced automated tests with a 70–75% coverage requirement",
   "@rm_exp5_b2": {
     "description": "README experience entry 5 — achievement bullet 2."
   },
-  "rm_exp5_b3": "Integrated YuMoney payments",
+  "rm_exp5_b3": "Migrated the codebase to null safety and cleaned up legacy code",
   "@rm_exp5_b3": {
     "description": "README experience entry 5 — achievement bullet 3."
   },
-  "rm_exp5_b4": "Mentored a Flutter developer, did code reviews",
+  "rm_exp5_b4": "Mentored a Flutter developer",
   "@rm_exp5_b4": {
     "description": "README experience entry 5 — achievement bullet 4."
   },
@@ -429,7 +433,7 @@
   "@rm_exp6_sum": {
     "description": "README experience entry 6 — one-sentence engagement summary."
   },
-  "rm_exp6_b1": "Implemented complex UI components and animations using Flutter Canvas",
+  "rm_exp6_b1": "Built complex UI components and animations, some of them with Flutter Canvas",
   "@rm_exp6_b1": {
     "description": "README experience entry 6 — achievement bullet 1."
   },
@@ -465,19 +469,19 @@
   "@rm_sk3_b": {
     "description": "README skills group 3 — mobile security body line."
   },
-  "rm_sk4_t": "AI-first tooling",
+  "rm_sk4_t": "AI agent tooling",
   "@rm_sk4_t": {
     "description": "README skills group 4 — heading."
   },
-  "rm_sk4_b": "Claude Code, Codex, Cursor, opencode, agent harnesses, multi-agent pipelines, agent skills & CLIs, automated PR review, prompt engineering.",
+  "rm_sk4_b": "Claude Code, Codex, OpenCode, Cursor, MCP, agent harnesses and skills, multi-agent pipelines, automated PR review, prompt-injection defense, prompt engineering.",
   "@rm_sk4_b": {
     "description": "README skills group 4 — AI-first tooling body line."
   },
-  "rm_sk5_t": "Backend, web & infrastructure (addition)",
+  "rm_sk5_t": "Backend, web & infrastructure",
   "@rm_sk5_t": {
     "description": "README skills group 5 — heading."
   },
-  "rm_sk5_b": "Node.js / TypeScript (Fastify), Redis, Next.js / React, Java / Spring Boot, SQL (PostgreSQL, SQLite), REST API design, Docker, CI/CD, nginx / Apache (reverse proxy, WAF); working knowledge of AWS, Kubernetes, Go, and C++.",
+  "rm_sk5_b": "Node.js / TypeScript (Fastify), Java / Spring Boot, Firestore, Redis, WebSocket, REST API design, Next.js / React, Go (CLI tools, GoReleaser), SQL (PostgreSQL, SQLite), Docker, CI/CD, nginx / Apache (reverse proxy, WAF); basics of Kubernetes and C++.",
   "@rm_sk5_b": {
     "description": "README skills group 5 — backend & infrastructure body line."
   },
@@ -485,7 +489,7 @@
   "@rm_edu1_t": {
     "description": "README education entry 1 — degree + institution line."
   },
-  "rm_edu1_d": "GPA 5.0/5.0, diploma with honors",
+  "rm_edu1_d": "GPA 5.0/5.0, diploma with honors · Thesis: “Modular Architecture in a Flutter Mobile Application”",
   "@rm_edu1_d": {
     "description": "README education entry 1 — supporting detail line."
   },
@@ -497,9 +501,13 @@
   "@rm_edu2_d": {
     "description": "README education entry 2 — supporting detail line."
   },
-  "rm_cert1": "Professional Retraining Diploma — C/C++ Programming in UNIX-like OS — NRNU MEPhI",
-  "@rm_cert1": {
-    "description": "README document — certification line 1."
+  "rm_edu3_t": "Professional Retraining Diploma, MEPhI",
+  "@rm_edu3_t": {
+    "description": "README education entry 3 — title line (professional retraining)."
+  },
+  "rm_edu3_d": "C/C++ Programming on Unix-like Operating Systems",
+  "@rm_edu3_d": {
+    "description": "README education entry 3 — supporting detail line."
   },
   "rm_cert2": "\"Java\" short-term skills program — MEPhI Digital Center / Greenatom (Rosatom)",
   "@rm_cert2": {

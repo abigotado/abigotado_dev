@@ -28,16 +28,16 @@
   <text x="114" y="320" font-family="sans-serif" font-size="74" font-weight="700" fill="#E8EAF0">Nikita Kovalenko</text>
 
   <!-- tagline -->
-  <text x="116" y="370" font-family="sans-serif" font-size="29" fill="#9AA3B2">Team Lead / Flutter Engineer · architecture · full-stack · AI-first</text>
+  <text x="116" y="370" font-family="sans-serif" font-size="29" fill="#9AA3B2">AI Engineer / Full-Stack Developer · agent harnesses · Flutter</text>
 
   <!-- metric chips -->
   <g font-family="monospace">
     <rect x="116" y="420" width="232" height="86" rx="12" fill="#1E222B" stroke="#2A2F3A"/>
-    <text x="140" y="455" font-size="16" fill="#9AA3B2">UI responsiveness</text>
-    <text x="140" y="489" font-size="26" font-weight="700" fill="#E8EAF0">×3–5</text>
+    <text x="140" y="455" font-size="16" fill="#9AA3B2">app speed</text>
+    <text x="140" y="489" font-size="26" font-weight="700" fill="#E8EAF0">×3</text>
 
     <rect x="364" y="420" width="232" height="86" rx="12" fill="#1E222B" stroke="#2A2F3A"/>
-    <text x="388" y="455" font-size="16" fill="#9AA3B2">test coverage</text>
+    <text x="388" y="455" font-size="16" fill="#9AA3B2">coverage target</text>
     <text x="388" y="489" font-size="26" font-weight="700" fill="#E8EAF0">70–75%</text>
 
     <rect x="612" y="420" width="232" height="86" rx="12" fill="#1E222B" stroke="#2A2F3A"/>

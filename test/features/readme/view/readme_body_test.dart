@@ -244,7 +244,7 @@ void main() {
     // -------------------------------------------------------------------------
     group('education / certifications / languages', () {
       testWidgets(
-        'education titles (×2) and certification lines (×2) render',
+        'education titles (×3) and the certification line (×1) render',
         (tester) async {
           await _pumpBody(tester, surface: const Size(1000, 5000));
           final l10n = AppLocalizations.of(
@@ -253,7 +253,7 @@ void main() {
 
           expect(find.text(l10n.rm_edu1_t), findsOneWidget);
           expect(find.text(l10n.rm_edu2_t), findsOneWidget);
-          expect(find.text(l10n.rm_cert1), findsOneWidget);
+          expect(find.text(l10n.rm_edu3_t), findsOneWidget);
           expect(find.text(l10n.rm_cert2), findsOneWidget);
         },
       );

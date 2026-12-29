@@ -7,11 +7,11 @@ import 'package:abigotado_dev/src/l10n/gen/app_localizations.dart';
 /// **To update the skills:** add or remove a [ReadmeSkillGroup] here. No
 /// widget code changes are needed.
 const List<ReadmeSkillGroup> readmeSkillGroups = [
+  ReadmeSkillGroup(title: _t4, body: _b4),
+  ReadmeSkillGroup(title: _t5, body: _b5),
   ReadmeSkillGroup(title: _t1, body: _b1),
   ReadmeSkillGroup(title: _t2, body: _b2),
   ReadmeSkillGroup(title: _t3, body: _b3),
-  ReadmeSkillGroup(title: _t4, body: _b4),
-  ReadmeSkillGroup(title: _t5, body: _b5),
 ];
 
 // Top-level functions so the tear-offs above are compile-time constants
