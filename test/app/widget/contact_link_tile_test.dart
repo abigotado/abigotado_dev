@@ -93,7 +93,7 @@ void main() {
       testWidgets('tap opens the right url — mailto tile', (tester) async {
         const link = ContactLink(
           label: 'Email',
-          url: 'mailto:nik.koval.89@gmail.com',
+          url: 'mailto:nik.koval@abigotado.dev',
         );
 
         final fake = await _pumpTile(tester, link: link);
@@ -103,7 +103,7 @@ void main() {
 
         expect(
           fake.opened.single,
-          equals(Uri.parse('mailto:nik.koval.89@gmail.com')),
+          equals(Uri.parse('mailto:nik.koval@abigotado.dev')),
         );
       });
     });
