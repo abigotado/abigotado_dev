@@ -21,8 +21,9 @@ Ship the current change as a pull request:
    README); otherwise say so in the PR body and the owner regenerates on
    `main` after merge.
 6. Wait for CI, and check that both reviews (`reviewer`, then the Codex second
-   opinion) are on the PR's head commit; a commit added after them needs them
-   again.
+   opinion) passed on the PR's head commit and are recorded there, as
+   `CLAUDE.md` → **Git & publication** defines, also when the change skipped
+   the pipeline; a commit added after them needs them again.
 7. Merge only if `CLAUDE.md` → **Git & publication** allows it; otherwise
    leave the PR open for the owner. Never push `main` directly. Each merge
    deploys production at once (`cd.yml`).

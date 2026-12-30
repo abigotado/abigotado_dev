@@ -103,8 +103,12 @@ produces. Single-file mechanical fixes may skip the pipeline.
   (`cd.yml` → GitHub Pages).
 - An agent session may merge a pull request only when both reviews of the
   [agent workflow](#agent-workflow) — the `reviewer` agent, then the Codex
-  second opinion — are recorded on its final commit and CI is green. The
-  session that owns the pull request merges it, never a subagent.
+  second opinion — passed on its final commit and are recorded there, and CI is
+  green. A review passed when its verdict is a pass (`reviewer`: ship-ready)
+  and no blocking finding is left open. Skipping the pipeline does not skip
+  these reviews for such a merge: without both passes the pull request waits
+  for the owner. The session that owns the pull request merges it, never a
+  subagent.
 - A pull request that changes workflows (`.github/workflows/`), `tool/`, the
   test or analyzer setup (such as `dart_test.yaml`, `analysis_options.yaml`,
   `test/flutter_test_config.dart`, `test/golden/golden_harness.dart` and the

@@ -41,6 +41,9 @@ dart format .              # formatting
 ## How it's built
 
 This project is developed through a test-driven agent orchestration pipeline —
-`planner → advisor → coder → test-writer → coder → reviewer (+ second-opinion)` —
-with a human in the loop at every gate. See [`CLAUDE.md`](CLAUDE.md) for the rules
-and [`.claude/agents/`](.claude/agents) for the playbooks.
+`planner → advisor → coder → test-writer → coder → reviewer (+ second-opinion)`.
+An agent session may merge a pull request only once both reviews have passed and
+are recorded on its final commit and CI is green, while changes to workflows,
+tooling, test and analyzer setup or agent instructions wait for the owner. See
+[`CLAUDE.md`](CLAUDE.md) for the rules and [`.claude/agents/`](.claude/agents)
+for the playbooks.
