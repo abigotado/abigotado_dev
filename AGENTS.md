@@ -19,7 +19,8 @@ Golden-tagged tests skip locally by design (Linux CI verifies them).
 
 ## Git
 
-Work lands via pull requests into `main`; never push or merge `main` directly —
-a `main` push deploys production (`cd.yml`). Branch prefixes CI runs on:
+Work lands via pull requests into `main`; never push `main` directly. Each
+merge deploys production at once (`cd.yml`). When an agent session may merge:
+[`CLAUDE.md`](CLAUDE.md) → **Git & publication**. Branch prefixes CI runs on:
 `feat/**`, `fix/**`, `chore/**`, `docs/**`. Golden baselines regenerate only
 via the owner-triggered `generate` job in `golden.yml`.

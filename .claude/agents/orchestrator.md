@@ -56,6 +56,7 @@ After `reviewer`, the main session also runs a **Codex second-opinion**
 - The review blockers in `CLAUDE.md` and the path-scoped rules under
   `.claude/rules/` are exactly that — blockers.
 - Publication is PR-only: a change ends in a PR into `main`, never a direct
-  `main` push or merge — a `main` push deploys production (`cd.yml`). Golden
+  `main` push. Each merge deploys production at once (`cd.yml`); when an agent
+  session may merge is in `CLAUDE.md` → **Git & publication**. Golden
   baselines regenerate only via the owner-triggered `generate` job in
   `golden.yml`.
