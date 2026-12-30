@@ -42,7 +42,8 @@ dart format .              # formatting
 
 This project is developed through a test-driven agent orchestration pipeline —
 `planner → advisor → coder → test-writer → coder → reviewer (+ second-opinion)`.
-An agent session may merge only once both reviews pass and CI is green, while
-changes to workflows, tooling, test and analyzer setup or agent instructions wait
-for the owner. See [`CLAUDE.md`](CLAUDE.md) for the rules and
-[`.claude/agents/`](.claude/agents) for the playbooks.
+An agent session may merge a pull request only once both reviews have passed and
+are recorded on its final commit and CI is green, while changes to workflows,
+tooling, test and analyzer setup or agent instructions wait for the owner. See
+[`CLAUDE.md`](CLAUDE.md) for the rules and [`.claude/agents/`](.claude/agents)
+for the playbooks.
