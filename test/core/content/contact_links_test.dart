@@ -58,10 +58,10 @@ void main() {
     group('specific urls present', () {
       final urls = contactLinks.map((l) => l.url).toList();
 
-      test('email entry: mailto:nik.koval.89@gmail.com', () {
+      test('email entry: mailto:nik.koval@abigotado.dev', () {
         expect(
           urls,
-          contains('mailto:nik.koval.89@gmail.com'),
+          contains('mailto:nik.koval@abigotado.dev'),
           reason: 'email contact link must be present',
         );
       });
